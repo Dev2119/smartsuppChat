@@ -1,6 +1,5 @@
 import "./globals.css";
-// import SmartsuppScript from "./components/SmartsuppScript";
-import LiveChatClient from "./components/LiveChatClient";
+import SmartsuppScript from "./components/SmartsuppScript";
 import RouteReload from "./components/RouteReload";
 
 export const metadata = {
@@ -14,9 +13,7 @@ export default function RootLayout({ children }) {
       <body>
         <RouteReload />
         {children}
-        {/* <SmartsuppScript />  */}
-        <LiveChatClient /> 
-        
+        <SmartsuppScript />
       </body>
     </html>
   );
