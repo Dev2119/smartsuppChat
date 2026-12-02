@@ -7,6 +7,6 @@ import { LiveChatWidget } from "@livechat/widget-react";
 
 export default function LiveChatClient() {
   return (
-   <LiveChatWidget license="19476820" />
+   <LiveChatWidget license="20036730" />
   );
 }
